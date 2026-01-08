@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Lavadoras</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        /* HEADER */
+        .header {
+            background-color: #0d3b66;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        /* CATÁLOGO */
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            padding: 2rem;
+        }
+
+        /* TARJETAS */
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            text-align: center;
+            padding-bottom: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.04);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* TEXTO */
+        .card h2 {
+            margin: 1rem 0 0.5rem;
+        }
+
+        .detalle {
+            font-size: 0.9rem;
+            margin: 0.3rem 0;
+        }
+
+        .precio {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #e63946;
+            margin: 0.8rem 0;
+        }
+
+        /* BOTÓN */
+        .btn {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 0.6rem 1.5rem;
+            background-color: #0d3b66;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e63946;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #0d3b66;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1>Reparacion y Venta De Lavadoras Rivera</h1>
+    <p>Las mejores lavadoras al mejor precio</p>
+</header>
+
+<section class="catalogo">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=Lavadora+18kg" alt="Lavadora automática 18 kg">
+        <h2>Lavadora Automática</h2>
+        <p class="detalle">Capacidad: 18 kg</p>
+        <p class="detalle">Ahorro de agua y energía</p>
+        <p class="precio">$7,999 MXN</p>
+        <a href="#" class="btn">Contactar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=Lavadora+13kg" alt="Lavadora semiautomática 13 kg">
+        <h2>Lavadora Semiautomática</h2>
+        <p class="detalle">Capacidad: 13 kg</p>
+        <p class="detalle">Ideal para el hogar</p>
+        <p class="precio">$5,499 MXN</p>
+        <a href="#" class="btn">Contactar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=Lavadora+20kg" alt="Lavadora carga frontal 20 kg">
+        <h2>Lavadora Carga Frontal</h2>
+        <p class="detalle">Capacidad: 20 kg</p>
+        <p class="detalle">Silenciosa y potente</p>
+        <p class="precio">$12,999 MXN</p>
+        <a href="#" class="btn">Contactar</a>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>📍 Tijuana, B.C. | 📞 664 000 0000</p>
+    <p>© 2026 Reparacion y Venta De Lavadoras Rivera</p>
+</footer>
+
+</body>
+</html>
